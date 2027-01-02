@@ -135,5 +135,19 @@
     "description": "Explore Desi shopping in the USA. Discover Pakistani and Indian groceries, spices, traditional clothing, beauty products, gifts, and South Asian essentials.",
     "file": "desi-shopping-usa-complete-guide.html",
     "date": "2026-12-20"
+  },
+  {
+    "keyword": "ramadan pantry list with pakistani and indian staples",
+    "title": "Ramadan Pantry List with Pakistani and Indian Staples",
+    "description": "Build a ramadan pantry list with pakistani and indian staples: suhoor, iftar, sweets and drinks, plus a simple framework to plan quantities, cut waste.",
+    "file": "ramadan-pantry-list-with-pakistani-and-indian-staples.html",
+    "date": "2027-01-02",
+    "archetype": "authority_guide",
+    "archetype_confidence": 0.62,
+    "risk_level": "low",
+    "requires_human_review": false,
+    "google_quality_passed": true,
+    "eeat_score": 100,
+    "seo_aeo_score": 9.55
   }
 ]
